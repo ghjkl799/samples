@@ -1,0 +1,39 @@
+﻿ResourceClaims
+
+ResourceType: user
+ResourceId: 1
+ClaimId: 1
+ClaimKey: szerv
+ClaimValue: A1
+
+ResourceType: user
+ResourceId: 1
+ClaimId: 1
+ClaimKey: beo
+ClaimValue: beoszott
+
+HierType: szerv
+HierLeft: A1
+HierRight: A1
+Distance: 0
+
+HierType: szerv
+HierLeft: A1
+HierRight: A1-11
+Distance: -1
+
+ResourceType: dokumentum
+ResourceId: 1
+ClaimId: 2
+ClaimKey: szerv
+ClaimValue: K
+
+ResourceType: dokumentum
+ResourceId: 1
+ClaimId: 2
+ClaimKey: beo
+ClaimValue: beosztott
+
+
+
+AuthzBuilder.AddResource(user)
